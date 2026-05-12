@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wildfire Insurance Defense Dossier — Backburn</title>
+<meta name="description" content="Generate an insurance-grade Wildfire Mitigation Dossier for your Colorado home in 90 seconds. Use it to keep your policy or qualify for the FAIR Plan.">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="stylesheet" href="styles.css">
+<script defer data-domain="backburn.majorsolutions.studio" src="https://us.i.posthog.com/static/array.js"></script>
+<script>
+  !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.async=!0,p.src=s.api_host+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags getFeatureFlag getFeatureFlagPayload reloadFeatureFlags group updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures getActiveMatchingSurveys getSurveys getNextSurveyStep".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+  posthog.init('phc_QLq1IyOJF3FIKXvF462tepbZqLj4hHUl5j3OkXE1ReT',{api_host:'https://us.i.posthog.com'});
+</script>
+</head>
+<body class="tool-page">
+
+<header class="site-header">
+  <a href="/" class="brand">
+    <img src="logo.png" alt="Backburn" class="brand-logo" onerror="this.style.display='none'">
+    <span class="brand-name">Backburn</span>
+  </a>
+  <nav class="site-nav">
+    <a href="/">Home</a>
+    <a href="/tool.html" class="active">Dossier Tool</a>
+    <a href="#how-it-works">How it works</a>
+  </nav>
+</header>
+
+<main class="tool-main">
+  <section class="tool-intro">
+    <div class="badge-pill">Colorado homeowners · Free risk assessment</div>
+    <h1>Generate your <span class="accent">Wildfire Insurance Defense Dossier</span></h1>
+    <p class="lede">Insurers are using wildfire risk scores to drop Colorado homeowners. We use the same data to build the documentation that keeps you covered — or qualifies you for the FAIR Plan.</p>
+    <ul class="trust-row">
+      <li>NFPA 1144 aligned</li>
+      <li>IBHS Wildfire Prepared format</li>
+      <li>Colorado FAIR Plan packet</li>
+      <li>90-second turnaround</li>
+    </ul>
+  </section>
+
+  <section class="tool-card" id="dossier-tool">
+    <form id="dossier-form" class="dossier-form">
+      <div class="form-row">
+        <label for="address">Property address (Colorado)
+          <span class="hint">Street + city is fine — we just need the parcel.</span>
+        </label>
+        <input id="address" name="address" type="text" placeholder="e.g. 28415 Buffalo Park Rd, Evergreen, CO" required>
+      </div>
+
+      <div class="form-row">
+        <label for="zip">ZIP code</label>
+        <input id="zip" name="zip" type="text" pattern="[0-9]{5}" placeholder="80439" required>
+      </div>
+
+      <div class="form-grid">
+        <div class="form-row">
+          <label for="year_built">Year built</label>
+          <input id="year_built" name="year_built" type="number" min="1880" max="2026" placeholder="1996">
+        </div>
+
+        <div class="form-row">
+          <label for="roof_material">Roof material</label>
+          <select id="roof_material" name="roof_material">
+            <option value="">Select...</option>
+            <option value="composite_asphalt">Composite / asphalt shingle</option>
+            <option value="metal">Metal</option>
+            <option value="tile_concrete">Tile / concrete</option>
+            <option value="wood_shake">Wood shake</option>
+            <option value="unknown">Not sure</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <label for="siding_material">Siding material</label>
+          <select id="siding_material" name="siding_material">
+            <option value="">Select...</option>
+            <option value="wood">Wood / cedar</option>
+            <option value="vinyl">Vinyl</option>
+            <option value="stucco">Stucco</option>
+            <option value="fiber_cement">Fiber cement (Hardie)</option>
+            <option value="brick_stone">Brick / stone</option>
+            <option value="log">Log</option>
+            <option value="unknown">Not sure</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <label for="deck_material">Deck material</label>
+          <select id="deck_material" name="deck_material">
+            <option value="">Select...</option>
+            <option value="none">No deck</option>
+            <option value="wood_treated">Treated wood</option>
+            <option value="wood_untreated">Untreated wood / cedar</option>
+            <option value="composite">Composite (Trex)</option>
+            <option value="metal_concrete">Metal / concrete</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <label for="tree_distance">Closest tree to home</label>
+          <select id="tree_distance" name="tree_distance">
+            <option value="">Select...</option>
+            <option value="under_5">Under 5 feet</option>
+            <option value="5_30">5–30 feet</option>
+            <option value="30_100">30–100 feet</option>
+            <option value="over_100">Over 100 feet</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <label for="defensible_space">Defensible space work done?</label>
+          <select id="defensible_space" name="defensible_space">
+            <option value="">Select...</option>
+            <option value="none">None yet</option>
+            <option value="partial">Some — Zone 1 only</option>
+            <option value="full">Yes — Zones 1, 2, 3</option>
+            <option value="unknown">Not sure</option>
+          </select>
+        </div>
+      </div>
+
+      <button type="submit" class="btn-primary" id="submit-btn">
+        <span class="btn-label">Generate my dossier preview</span>
+        <span class="btn-spinner" hidden>Analyzing…</span>
+      </button>
+      <p class="microcopy">Free preview. No card. Full dossier delivered by email if you opt in.</p>
+    </form>
+
+    <div id="error-banner" class="error-banner" hidden></div>
+  </section>
+
+  <section id="results" class="results-card" hidden>
+    <div class="results-header">
+      <div class="results-meta">
+        <div class="results-eyebrow">Dossier preview — generated <span id="generated-time"></span></div>
+        <h2 id="results-address"></h2>
+      </div>
+      <div class="risk-gauge">
+        <div class="risk-score" id="risk-score">—</div>
+        <div class="risk-label" id="risk-category">Risk score</div>
+      </div>
+    </div>
+
+    <div class="results-grid">
+      <div class="results-section">
+        <h3>Top hazards identified</h3>
+        <ol id="hazards-list" class="hazards-list"></ol>
+      </div>
+
+      <div class="results-section">
+        <h3>Mitigation plan</h3>
+        <ol id="mitigations-list" class="mitigations-list"></ol>
+      </div>
+    </div>
+
+    <div class="results-section">
+      <h3>Estimated insurance impact</h3>
+      <div class="impact-grid">
+        <div class="impact-card">
+          <div class="impact-label">Potential premium reduction</div>
+          <div class="impact-value" id="premium-estimate">—</div>
+        </div>
+        <div class="impact-card">
+          <div class="impact-label">FAIR Plan eligibility</div>
+          <div class="impact-value" id="fair-plan-eligibility">—</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="results-section">
+      <h3>Negotiation letter — opening paragraph</h3>
+      <blockquote id="negotiation-paragraph" class="negotiation-quote">—</blockquote>
+    </div>
+
+    <div class="capture-card">
+      <h3>Get the full Pro dossier</h3>
+      <p>Receive the complete insurer-grade PDF: photo evidence template, NFPA 1144 checklist, FAIR Plan application packet, and full negotiation letter. Free during beta.</p>
+      <form id="email-form" class="email-form">
+        <input id="email" name="email" type="email" placeholder="you@email.com" required>
+        <button type="submit" class="btn-accent">Send my full dossier</button>
+      </form>
+      <p id="email-status" class="email-status" hidden></p>
+    </div>
+  </section>
+
+  <section id="how-it-works" class="how-it-works">
+    <h2>How Backburn works</h2>
+    <ol class="steps">
+      <li>
+        <strong>Tell us about your home.</strong>
+        Address, roof, siding, deck, and how close your nearest tree sits.
+      </li>
+      <li>
+        <strong>We analyze parcel-level wildfire risk.</strong>
+        Using publicly available Colorado WUI maps, fuel models, and the same hardening criteria insurers use.
+      </li>
+      <li>
+        <strong>You receive an insurer-grade dossier.</strong>
+        NFPA 1144 + IBHS Wildfire Prepared + Colorado FAIR Plan formatted. Submit it to your insurer or to the FAIR Plan.
+      </li>
+    </ol>
+    <div class="disclaimer">
+      <strong>Note:</strong> Backburn produces homeowner-prepared documentation. It is not a substitute for a licensed wildfire mitigation inspection or insurance advice. Premium changes and FAIR Plan eligibility are determined solely by your insurer or the Colorado FAIR Plan Association.
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div>© 2026 Backburn · Built by <a href="https://majorsolutions.studio">Major Solutions Studio</a></div>
+  <div><a href="/">Home</a> · <a href="mailto:hello@majorsolutions.studio">Contact</a></div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
